@@ -1,0 +1,65 @@
+// pnpm exec prisma migrate dev --name init or npx prisma migrate dev --name init
+// pnpm exec prisma generate or npx prisma generate
+
+generator client {
+    provider = "prisma-client-js"
+    output   = "../src/generated/prisma"
+}
+
+datasource db {
+    provider = "postgresql"
+}
+
+model Book {
+    id           String    @id @default(uuid())
+    userId       String
+    User         User      @relation(fields: [userId], references: [id])
+    title        String
+    author       String
+    genre        String
+    toc          String    @default("") // Table Of Contents
+    htmlBody     String    @default("")
+    mdBody       String    @default("")
+    htmlUsage    String    @default("")
+    mdUsage      String    @default("")
+    language     String    @default("")
+    summary      String    @default("")
+    introduction String    @default("") 
+    afterEnd     String    @default("") 
+    otherBooks   String    @default("") // Introduction other books
+    isPublished  Boolean   @default(false)
+    kindle       String    @default("")
+    isGptRunning Boolean   @default(false)
+    temporaryGpt String    @default("")
+    gptProgress  String    @default("")
+    coverImageId String    @default("")
+    defaultStyle String    @default("")
+    deleted      Boolean   @default(false)
+    publishedAt  DateTime?
+    createdAt    DateTime  @default(now())
+    updatedAt    DateTime  @updatedAt
+}
+
+model CoverImage {
+    id        String   @id @default(uuid())
+    userId    String
+    User      User     @relation(fields: [userId], references: [id])
+    imagePath String   @default("")
+    altText   String   @default("")
+    createdAt DateTime @default(now())
+    updatedAt DateTime @updatedAt
+}
+
+model User {
+    id           String       @id @default(uuid())
+    email        String       @unique
+    password     String
+    name         String       @default("")
+    gptEnabled   Boolean      @default(false)
+    is2faEnabled Boolean      @default(false)
+    twoFaSecret  String?
+    createdAt    DateTime     @default(now())
+    updatedAt    DateTime     @updatedAt
+    books        Book[] 
+    coverImages  CoverImage[]
+}

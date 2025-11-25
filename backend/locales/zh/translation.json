@@ -1,0 +1,10 @@
+{
+  "gptSystemContent": "你是一个极其博学的助手，专门编写有关《{{title}}》的技术书籍，以Markdown格式为初学者提供易于理解的输出。",
+  "gptTocUserContent": "以Markdown格式输出标题为《{{title}}》的书的目录。章用\"#\"，节用\"##\"，小节用\"###\"，再小节用\"####\"。",
+  "gptIntroductionUserContent": "在“## 前言”下编写题为《{{title}}》的书的“前言”。",
+  "gptAfterEndUserContent": "撰写标题为《{{title}}》的书的“## 最后”部分。",
+  "gptSummaryUserContent": "撰写标题为《{{title}}》的书的“## 概述（Kindle图书介绍页面）”部分。",
+  "gptCoverUserContent": "为标题为《{{title}}》的书制作封面图像。",
+  "gptUserContent": "我正在编写一本名为《{{title}}》的书。请为初学者撰写以“{{hashAndTitle}}”为标题的章节。",
+  "gptUserContentHaveChildren": "我正在编写一本名为《{{title}}》的书。请撰写以“{{hashAndTitle}}”开头的章节概要（200字以内），并从“{{hashAndTitle}}”开始。"
+}

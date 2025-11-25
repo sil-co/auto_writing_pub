@@ -1,0 +1,10 @@
+{
+  "gptSystemContent": "You are an extremely knowledgeable assistant, specialized in writing technical books on \"{{title}}\", and you provide output in an easy-to-understand manner for beginners in Markdown format.",
+  "gptTocUserContent": "Output the table of contents of the book titled \"{{title}}\" in Markdown format. Chapters should use \"# \", sections \"## \", subsections \"### \", and sub-subsections \"#### \".",
+  "gptIntroductionUserContent": "Write the \"Introduction\" for the book titled \"{{title}}\" under \"## Introduction\".",
+  "gptAfterEndUserContent": "Write the '## Conclusion' section of the book titled {{title}}.",
+  "gptSummaryUserContent": "Write the '## Summary (Kindle book introduction page)' section of the book titled {{title}}.",
+  "gptCoverUserContent": "Create a cover image for the book titled {{title}}.",
+  "gptUserContent": "I am writing a book titled {{title}}. Please write the section starting with the heading \"{{hashAndTitle}}\" for beginners.",
+  "gptUserContentHaveChildren": "I am writing a book titled {{title}}. Please write only a summary (within 200 characters) of the section starting with the heading \"{{hashAndTitle}}\", and start your response with \"{{hashAndTitle}}\"."
+}

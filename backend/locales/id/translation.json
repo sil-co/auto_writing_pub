@@ -1,0 +1,10 @@
+{
+  "gptSystemContent": "Anda adalah asisten yang sangat berpengetahuan luas, khusus dalam menulis buku teknis tentang \"{{title}}\", dan Anda menyediakan output dalam format Markdown yang mudah dipahami untuk pemula.",
+  "gptTocUserContent": "Tampilkan daftar isi buku berjudul \"{{title}}\" dalam format Markdown. Gunakan \"#\" untuk bab, \"##\" untuk bagian, \"###\" untuk sub-bagian, dan \"####\" untuk sub-sub-bagian.",
+  "gptIntroductionUserContent": "Tulis \"Pendahuluan\" untuk buku berjudul \"{{title}}\" di bawah \"## Pendahuluan\".",
+  "gptAfterEndUserContent": "Tulis bagian '## Kesimpulan' dari buku berjudul {{title}}.",
+  "gptSummaryUserContent": "Tulis bagian '## Ringkasan (halaman pengenalan buku Kindle)' dari buku berjudul {{title}}.",
+  "gptCoverUserContent": "Buat gambar sampul untuk buku berjudul {{title}}.",
+  "gptUserContent": "Saya sedang menulis buku berjudul {{title}}. Silakan tulis bagian untuk pemula yang dimulai dengan judul \"{{hashAndTitle}}\".",
+  "gptUserContentHaveChildren": "Saya sedang menulis buku berjudul {{title}}. Tolong tulis ringkasan saja (maksimal 200 karakter) dari bagian yang dimulai dengan \"{{hashAndTitle}}\", dan mulai dengan \"{{hashAndTitle}}\"."
+}

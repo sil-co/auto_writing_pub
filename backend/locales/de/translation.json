@@ -1,0 +1,10 @@
+{
+  "gptSystemContent": "Sie sind ein äußerst sachkundiger Assistent, der sich auf das Schreiben technischer Bücher über \"{{title}}\" spezialisiert hat, und Sie bieten Anfängern eine leicht verständliche Ausgabe im Markdown-Format.",
+  "gptTocUserContent": "Gib das Inhaltsverzeichnis des Buches mit dem Titel \"{{title}}\" im Markdown-Format aus. Verwende \"#\" für Kapitel, \"##\" für Abschnitte, \"###\" für Unterabschnitte und \"####\" für Unter-Unterabschnitte.",
+  "gptIntroductionUserContent": "Schreiben Sie die \"Einleitung\" für das Buch mit dem Titel \"{{title}}\" unter \"## Einleitung\".",
+  "gptAfterEndUserContent": "Schreiben Sie den Abschnitt '## Fazit' des Buches mit dem Titel {{title}}.",
+  "gptSummaryUserContent": "Schreiben Sie den Abschnitt '## Zusammenfassung (Kindle-Bucheinführungsseite)' des Buches mit dem Titel {{title}}.",
+  "gptCoverUserContent": "Erstellen Sie ein Titelbild für das Buch mit dem Titel {{title}}.",
+  "gptUserContent": "Ich schreibe ein Buch mit dem Titel {{title}}. Bitte schreiben Sie den Abschnitt für Anfänger, der mit der Überschrift \"{{hashAndTitle}}\" beginnt.",
+  "gptUserContentHaveChildren": "Ich schreibe ein Buch mit dem Titel {{title}}. Bitte verfassen Sie nur eine Zusammenfassung (maximal 200 Zeichen) des Abschnitts, der mit „{{hashAndTitle}}“ beginnt, und beginnen Sie mit „{{hashAndTitle}}“."
+}

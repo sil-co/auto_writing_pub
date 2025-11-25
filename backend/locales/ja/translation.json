@@ -1,0 +1,10 @@
+{
+  "gptSystemContent": "あなたは、「{{title}}」に関する技術的な本の執筆に特化した、非常に知識豊富なアシスタントであり、初学者向けにわかりやすくマークダウン形式で出力する。",
+  "gptTocUserContent": "「{{title}}」という本の目次をマークダウン形式で出力して。ただし、章は「# 」、節は「## 」、項は「### 」とする。",
+  "gptIntroductionUserContent": "{{title}}という本の「はじめに」を「## はじめに」に続けて執筆して。",
+  "gptAfterEndUserContent": "{{title}}という本の「## 最後に」を執筆して",
+  "gptSummaryUserContent": "{{title}}という本の「内容の要約(これは Amazon で商品説明として表示される)」を執筆して。",
+  "gptCoverUserContent": "{{title}}という本の表紙画像を作成して。",
+  "gptUserContent": "{{title}}という本を執筆しています。この本の「{{hashAndTitle}}」セクションを、初学者向けに「{{hashAndTitle}}」の見出しから始めて執筆してください。",
+  "gptUserContentHaveChildren": "{{title}}という本を執筆している。この本の「{{hashAndTitle}}」の概要のみを200文字以内で、「{{hashAndTitle}}」から書き始めて執筆してください。"
+}

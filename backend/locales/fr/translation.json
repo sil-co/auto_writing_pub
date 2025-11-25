@@ -1,0 +1,10 @@
+{
+  "gptSystemContent": "Vous êtes un assistant extrêmement compétent, spécialisé dans l'écriture de livres techniques sur \"{{title}}\", et vous fournissez une sortie dans un format facile à comprendre pour les débutants en format Markdown.",
+  "gptTocUserContent": "Générez la table des matières du livre intitulé \"{{title}}\" au format Markdown. Utilisez \"#\" pour les chapitres, \"##\" pour les sections, \"###\" pour les sous-sections et \"####\" pour les sous-sous-sections.",
+  "gptIntroductionUserContent": "Rédigez l'\"Introduction\" pour le livre intitulé \"{{title}}\" sous \"## Introduction\".",
+  "gptAfterEndUserContent": "Rédigez la section '## Conclusion' du livre intitulé {{title}}.",
+  "gptSummaryUserContent": "Rédigez la section '## Résumé (page d'introduction du livre Kindle)' du livre intitulé {{title}}.",
+  "gptCoverUserContent": "Créez une image de couverture pour le livre intitulé {{title}}.",
+  "gptUserContent": "J'écris un livre intitulé {{title}}. Veuillez rédiger la section destinée aux débutants commençant par le titre \"{{hashAndTitle}}\".",
+  "gptUserContentHaveChildren": "J'écris un livre intitulé {{title}}. Veuillez rédiger uniquement un résumé (moins de 200 caractères) de la section commençant par \"{{hashAndTitle}}\", et commencez par \"{{hashAndTitle}}\"."
+}

@@ -1,0 +1,10 @@
+{
+  "gptSystemContent": "Você é um assistente extremamente conhecedor, especializado em escrever livros técnicos sobre \"{{title}}\", e fornece a saída de uma maneira fácil de entender para iniciantes em formato Markdown.",
+  "gptTocUserContent": "Exiba o índice do livro intitulado \"{{title}}\" no formato Markdown. Use \"#\" para capítulos, \"##\" para seções, \"###\" para subseções e \"####\" para sub-subseções.",
+  "gptIntroductionUserContent": "Escreva a \"Introdução\" do livro intitulado \"{{title}}\" sob \"## Introdução\".",
+  "gptAfterEndUserContent": "Escreva a seção '## Conclusão' do livro intitulado {{title}}.",
+  "gptSummaryUserContent": "Escreva a seção '## Resumo (página de introdução do livro Kindle)' do livro intitulado {{title}}.",
+  "gptCoverUserContent": "Crie uma imagem de capa para o livro intitulado {{title}}.",
+  "gptUserContent": "Estou escrevendo um livro chamado {{title}}. Por favor escreva a seção para iniciantes que começa com o título \"{{hashANdTitle}}\".",
+  "gptUserContentHaveChildren": "Estou escrevendo um livro chamado {{title}}. Por favor escreva apenas um resumo (até 200 caracteres) da seção que começa com \"{{hashAndTitle}}\", iniciando com \"{{hashAndTitle}}\"."
+}
