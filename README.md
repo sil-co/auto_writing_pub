@@ -1,3 +1,90 @@
+The English version is the bottom.
+
+# 自動執筆アプリ
+OpenAI API (ChatGPT) を使用して、Markdown の目次から書籍全体を生成します。
+
+## 概要
+![demo](/design/resources/images/demo.png)
+自動執筆アプリは、書籍用のシンプルな Markdown エディターを提供するフルスタックアプリケーションです。
+OpenAI API (ChatGPT) を使用して、各章とセクションを構造化されたテキストに展開します。
+コンテンツを迅速かつ一貫して生成したいクリエイター、教育者、開発者向けに設計されています。
+
+## 機能
+- Markdown からの書籍生成 - Markdown の目次を提供し、章全体を自動生成します。
+- 多言語サポート - i18next を搭載し、ローカライズが容易です。
+- ライブ Markdown プレビュー - `react-markdown` を使用した組み込みプレビュー。
+- シンプルな UI - TailwindCSS でスタイル設定されています。
+- タイプセーフなバックエンド - Express + TypeScript + Prisma。
+- PostgreSQLデータベース - Docker内で実行されるため、簡単にセットアップできます。
+- OpenAIとの統合 - GPTモデルを使用して高品質なコンテンツを生成します。
+
+---
+
+## 技術スタック
+### フロントエンド
+- React
+- TypeScript
+- TailwindCSS
+- i18next
+- react-markdown
+- Vite
+
+### バックエンド
+- Express
+- TypeScript
+- Prisma
+- PostgreSQL (Docker)
+- OpenAI API (ChatGPT)
+
+---
+
+## 開始方法
+- 参考資料: `backend/README.md および frontend/README.md`
+
+---
+
+## 仕組み
+1. エディターに、以下のようなMarkdownの目次（TOC）を記述または貼り付けます。
+```md
+# TypeScript チュートリアル
+## 概要
+## JavaScript
+### JS と TS の違い
+## TypeScript
+### 機能
+```
+2. フロントエンドがバックエンドに目次を送信します。
+3. バックエンドが OpenAI API を使用してテキストを生成します。
+4. UI は生成された章をリアルタイムの Markdown プレビューとともに表示します。
+5. ユーザーが保存ボタンを押すと、コンテンツは Prisma 経由で PostgreSQL に保存されます。
+
+---
+
+## プロジェクト構造
+```
+auto_writing_app/
+│
+├── frontend/
+│ ├── public/
+│ ├── src/
+│ ├── vite.config.ts
+│ └── ...
+│
+└── backend/
+├── src/
+│ └── server.ts
+├── prisma/
+├── docker-compose.yml
+└── ...
+```
+
+---
+
+## 環境とセキュリティ
+- OpenAI API キーを `.env` に保存します（コミットしないでください）。
+
+---
+
 # Auto-Writing App
 Generate entire books from a Markdown table of contents using OpenAI API (ChatGPT).
 
